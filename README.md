@@ -1,7 +1,5 @@
 # My-Vue-App
 
-**PG29 Web App Frameworks**
-
 Date: 2026-01-24
 
 ## About the Project
@@ -10,7 +8,7 @@ This project is to create a leaderboard and contact screen in Vue.
 
 ### What I did:
 
-I took the code that was taken in class and added in 2 new screens, a leaderboard and contact. I added links to each of the screens and configured the routes for them. For each screen I made different components for them.
+I took the the base code and added in 2 new screens, a leaderboard and contact. I added links to each of the screens and configured the routes for them. For each screen I made different components for them.
 
 Leaderboard Components:
 - LeaderboardTable
